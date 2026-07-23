@@ -1,14 +1,15 @@
 import 'package:dio/dio.dart';
+import 'package:ftfl_practical_demo/core/network/api_client.dart';
+import 'package:ftfl_practical_demo/core/network/dio_client.dart';
+import 'package:ftfl_practical_demo/features/home/data/datasource/home_remote_datasource.dart';
+import 'package:ftfl_practical_demo/features/home/data/datasource/home_remote_datasource_impl.dart';
+import 'package:ftfl_practical_demo/features/home/data/repository/home_repository_impl.dart';
 import 'package:ftfl_practical_demo/features/home/domain/repository/home_repository.dart';
+import 'package:ftfl_practical_demo/features/home/domain/usecases/get_users_usecase.dart';
+import 'package:ftfl_practical_demo/features/home/presentation/bloc/home_bloc.dart';
 import 'package:get_it/get_it.dart';
 
-import '../../features/home/data/datasource/home_remote_datasource.dart';
-import '../../features/home/data/datasource/home_remote_datasource_impl.dart';
-import '../../features/home/data/repository/home_repository_impl.dart';
-import '../../features/home/domain/usecases/get_users_usecase.dart';
-import '../../features/home/presentation/bloc/home_bloc.dart';
-import '../network/api_client.dart';
-import '../network/dio_client.dart';
+
 
 final sl = GetIt.instance;
 

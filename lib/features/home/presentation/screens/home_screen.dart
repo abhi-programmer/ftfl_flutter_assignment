@@ -10,11 +10,9 @@ import 'package:ftfl_practical_demo/features/home/presentation/cards/dating_goal
 import 'package:ftfl_practical_demo/features/home/presentation/cards/interest_card.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/cards/lifestyle_card.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/cards/photo_card.dart';
-import 'package:ftfl_practical_demo/features/home/presentation/cards/pleasure_card.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/cards/prompt_card.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/cards/video_card.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/widgets/about_section.dart';
-import 'package:ftfl_practical_demo/features/home/presentation/widgets/home_bottom_navigation.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/widgets/home_appbar.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/widgets/match_chip.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/widgets/swipe_card_stack.dart';

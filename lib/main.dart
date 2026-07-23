@@ -4,11 +4,9 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:ftfl_practical_demo/core/di/injection_container.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/bloc/home_bloc.dart';
 import 'package:ftfl_practical_demo/features/home/presentation/bloc/home_event.dart';
-import 'package:ftfl_practical_demo/features/home/presentation/widgets/home_bottom_navigation.dart';
 import 'package:ftfl_practical_demo/features/main_screen.dart';
 
 import 'core/theme/app_theme.dart';
-import 'features/home/presentation/screens/home_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -5,7 +5,6 @@ import 'package:ftfl_practical_demo/features/compliment_ideas/presentation/widge
 import 'package:ftfl_practical_demo/features/compliment_ideas/presentation/widgets/compliment_category_chip.dart';
 import 'package:ftfl_practical_demo/features/compliment_ideas/presentation/widgets/compliment_header_idea.dart';
 import 'package:ftfl_practical_demo/features/compliment_ideas/presentation/widgets/use_compliment_button.dart';
-import 'package:ftfl_practical_demo/features/home/presentation/widgets/compliment_header.dart';
 
 class ComplimentIdeasPage extends StatefulWidget {
   const ComplimentIdeasPage({super.key});

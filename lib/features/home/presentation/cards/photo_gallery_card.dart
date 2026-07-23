@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:ftfl_practical_demo/features/home/presentation/widgets/gallery_image.dart';
+import 'package:ftfl_practical_demo/features/home/presentation/widgets/section_title.dart';
 
-import '../widgets/gallery_image.dart';
-import '../widgets/section_title.dart';
 
 class PhotoGalleryCard extends StatelessWidget {
   const PhotoGalleryCard({super.key});

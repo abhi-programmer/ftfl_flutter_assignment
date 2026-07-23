@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-import '../widgets/section_title.dart';
 
 class DatingGoalCard extends StatelessWidget {
   final String title;

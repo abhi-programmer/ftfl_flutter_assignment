@@ -1,6 +1,7 @@
-import '../models/user_model.dart';
+import 'package:ftfl_practical_demo/core/network/api_client.dart';
+import 'package:ftfl_practical_demo/features/home/data/models/user_model.dart';
+
 import 'home_remote_datasource.dart';
-import '../../../../core/network/api_client.dart';
 
 class HomeRemoteDatasourceImpl implements HomeRemoteDatasource {
   final ApiClient apiClient;

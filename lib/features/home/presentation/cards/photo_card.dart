@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:ftfl_practical_demo/features/home/presentation/widgets/common_profile_card.dart';
 
-import '../widgets/common_profile_card.dart';
 
 class PhotoCard extends StatelessWidget {
   final String image;
